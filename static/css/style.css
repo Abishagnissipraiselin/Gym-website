@@ -1,0 +1,110 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    color: antiquewhite;
+    margin: 0px;
+    padding: 0px;
+    background: url(../images/gym.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.left{
+    display: inline-block;
+    position: absolute;
+    top: 40px;
+    left: 50px;
+}
+
+.left img{
+    width: 80px;
+    filter: grayscale();    
+}
+
+.left div{
+    line-height: 20px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.mid{
+    display: block;
+    width: 80%;
+    margin: 30px auto;
+}
+
+.navbar{
+    display: inline-block;
+}
+
+.navbar li{
+    display: inline-block;
+}
+
+.navbar li a{
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+}
+
+.navbar li a:hover, .navbar li a.active{
+    text-decoration: underline;
+    color: chocolate;
+}
+
+.right{
+    position: absolute;
+    display: inline-block;
+    top: 40px;
+    right: 34px;
+}
+
+.button{
+    background-color: rgba(115, 10, 156, 0.151);
+    color: white;
+    margin: 0px 10px;
+    padding: 5px 10px;
+    /* border: 2px solid gray; */
+    border-radius: 5px;
+    font-size: small;
+    cursor: pointer;
+}
+
+.button:hover{
+    background-color: blueviolet;
+    /* color: black; */
+}
+
+.container{
+    border: 2px solid;
+    margin: 20px 300px;
+    padding: 40px;
+    width: 40%;
+    border-radius: 10px;
+}
+
+.form-group input{
+    text-align: center;
+    justify-content: center;
+    display: block;
+    width: 200px;
+    padding: 10px;
+    /* border: 2px solid; */
+    margin: 15px auto;
+    font-size: medium;
+    border-radius: 4px;
+
+}
+
+input:hover{
+    background-color: rgba(180, 132, 224, 0.205);
+    color: white;
+}
+
+.container h1{
+    text-align: center;
+}
+
+.container button{
+    display: block;
+    margin: 2px auto;
+}
